@@ -1,4 +1,3 @@
-
 # Hey, I'm Aditya.
 
 **Computer Science Undergraduate · Developer · Builder**
@@ -14,6 +13,12 @@ I enjoy building useful software and turning everyday problems into working prod
 - Enjoy exploring new technologies and understanding how systems work.
 - Build, deploy and maintain my own applications and services.
 - Currently expanding my knowledge of backend engineering and system design.
+
+## Certifications
+
+<p>
+  <a href="https://www.credly.com/badges/46e67133-88b0-4285-b3ba-2aea44524d46/public_url"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="100"></a>
+</p>
 
 ## Selected projects
 
