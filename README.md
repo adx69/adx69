@@ -24,6 +24,7 @@ I enjoy building useful software and turning everyday problems into working prod
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[BankGuard-IR](https://github.com/adx69/bankguard-ir)** | Offline tool that groups alerts, ranks incidents and cites source records to explain disputed payments in synthetic banking data. | `Python` `FastAPI` `SQLite` `scikit-learn` |
 | **[LidGuard](https://github.com/adx69/lidguard)** | Native macOS utility for managing closed-lid sessions with configurable battery limits, thermal safeguards and automatic recovery. | `Swift` `macOS` |
 | **[SRMX](https://srm.adityax.in)** | An independently developed and hosted platform focused on simplifying the digital experience for university students. | `Full-stack` `Self-hosted` |
 | **[ContribuX](https://github.com/adx69/ContribuX)** | A peer-to-peer skill exchange platform where students teach, learn and book sessions using a time-credit economy. | `Next.js` `MySQL` `Better Auth` |
@@ -32,11 +33,11 @@ I enjoy building useful software and turning everyday problems into working prod
 
 **Languages & Frameworks**
 
-![Languages](https://skillicons.dev/icons?i=ts,js,swift,react,nextjs)
+![Languages](https://skillicons.dev/icons?i=ts,js,swift,py,react,nextjs,fastapi)
 
 **Databases**
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,supabase)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase)
 
 **Cloud & Infrastructure**
 
